@@ -1,0 +1,13 @@
+interface:
+  display_name: MOV2RIG
+  short_description: Turn video motion into 3D animation for HTML or MP4
+  default_prompt: "Use $mov2rig to track each performer in the attached video, animate a different colored robot for each track, and export an interactive HTML viewer and an MP4 with the source footage above the robots."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true

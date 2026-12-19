@@ -1,0 +1,24 @@
+# Rust build output
+/rust/target/
+/rust/app/node_modules/
+/rust/app/dist/
+
+# Local model weights and archives (never commit weights; see THIRD_PARTY_NOTICES.md)
+*.tflite
+*.whl
+*.task
+*.npy
+*.npz
+
+# Python caches / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local scratch, logs and render outputs
+*.log
+/out/
+/dist/
+*.mp4
+*.glb

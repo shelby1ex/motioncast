@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = ["motioncast-core", "motioncast-cli"]
+exclude = ["app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+
+# TensorFlow Lite inference through tract is unusably slow in unoptimized
+# builds, so compile dependencies with optimizations in dev/test profiles.
+[profile.dev.package."*"]
+opt-level = 2

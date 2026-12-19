@@ -1,0 +1,17 @@
+[package]
+name = "motioncast-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MotionCast core: native Rust video-to-rig pipeline (port of MOV2RIG)"
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+rayon = "1"
+tract-tflite = "0.22"
+flatbuffers = "=23.5.26"
